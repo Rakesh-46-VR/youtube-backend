@@ -21,7 +21,7 @@ This is a simple backend project I built while learning backend development. It 
 ## Run locally
 1. Clone the repo
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Rakesh-46-VR/youtube-backend.git
 cd youtube-backend
 ```
 
